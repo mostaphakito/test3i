@@ -1,3 +1,1 @@
-// script.js
-
-console.log('مرحباً');
+console.log('hello');
