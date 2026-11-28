@@ -1,4 +1,4 @@
 # Progress
-- [ ] index.html
+- [x] index.html
 - [ ] script.js
 - [ ] style.css
